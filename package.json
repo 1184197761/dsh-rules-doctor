@@ -1,0 +1,36 @@
+{
+  "name": "dsh-rules-doctor",
+  "version": "1.0.0",
+  "description": "Audit an AGENTS.md-style rule file against machine-checkable criteria and give it an exit code: size vs. declared injection cap, key-shaped strings, wholesale forwarding, executable commands, declared-vs-installed plugins, and optional host checks.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./doctor.py": "./doctor.py"
+  },
+  "files": [
+    "index.js",
+    "doctor.py",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "rules-doctor.example.json"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "agents-md",
+    "lint",
+    "audit",
+    "rules"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}

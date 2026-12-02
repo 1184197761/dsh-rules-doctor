@@ -1,0 +1,10 @@
+{
+  "agents": "~/.dsh/AGENTS.md",
+  "profile": "desktop",
+  "bin": "~/bin",
+  "patch_glob": "*state*.json",
+  "ledger_cmd": ["python", "~/bin/conclusions.py", "list", "--limit", "1"],
+  "boot_services": "~/.dsh/dsh-plugins/dsh-agent-boot/services.json",
+  "startup_vbs": true,
+  "bin_max_files": 60
+}
